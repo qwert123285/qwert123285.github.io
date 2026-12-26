@@ -8,10 +8,7 @@
 const MY_EMAIL = "hello@example.com";
 
 const roles = [
-  "Web 开发者",
-  "开源爱好者",
-  "终身学习者",
-  "产品创造者"
+  "林建辉"
 ];
 
 const articles = [
