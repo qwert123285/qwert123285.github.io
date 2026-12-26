@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  个人网站快速修改指南（上线前把下面占位内容改成你自己的即可）：
+  1. 全局搜索「你的名字」，替换为你的姓名或昵称（共出现多处）。
+  2. GitHub 用户名（qwert123285）已自动填入链接，无需修改。
+  3. 全局搜索「hello@example.com」，替换为你的邮箱（script.js 里也有一处）。
+  4. 修改下方「关于我」「技能专长」「精选项目」里的介绍文字。
+  5. 修改「精选项目」卡片里的链接和项目名。
+  6. 文章卡片点击后的正文内容，在 script.js 顶部的 articles 数组里修改。
+  ============================================================
+-->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="你的名字的个人网站 —— 个人介绍、项目作品与技术分享">
+  <title>你的名字 · 个人主页</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✦</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">✦ <span>你的名字</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="打开菜单">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">关于我</a>
+        <a href="#skills">技能</a>
+        <a href="#projects">项目</a>
+        <a href="#articles">文章</a>
+        <a href="#contact">联系</a>
+        <button class="theme-btn" id="themeToggle" aria-label="切换深浅色主题">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 首屏 Hero -->
+    <section class="hero container">
+      <div class="hero-text">
+        <span class="badge">👋 欢迎来到我的个人空间</span>
+        <h1>你好，我是 <span class="accent">你的名字</span></h1>
+        <p class="hero-subtitle" id="typingText"></p>
+        <p class="hero-desc">
+          热爱创造与分享，专注于把想法变成产品。平时喜欢研究新技术、打磨细节，也乐于记录学习和实践中的收获。
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">查看我的项目 →</a>
+          <a href="https://github.com/qwert123285" target="_blank" rel="noopener" class="btn btn-outline">GitHub 主页</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/qwert123285" target="_blank" rel="noopener" title="GitHub">GitHub</a>
+          <span>·</span>
+          <a href="mailto:hello@example.com">Email</a>
+          <span>·</span>
+          <a href="#articles">博客文章</a>
+        </div>
+      </div>
+      <div class="hero-avatar">
+        <div class="avatar-ring">
+          <!-- 内联 SVG 头像，无需额外图片文件；也可以换成自己的照片 <img src="me.jpg" alt="头像"> -->
+          <svg viewBox="0 0 200 200" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#6366f1"/>
+                <stop offset="100%" stop-color="#06b6d4"/>
+              </linearGradient>
+            </defs>
+            <circle cx="100" cy="100" r="96" fill="url(#bgGrad)"/>
+            <circle cx="100" cy="80" r="34" fill="#ffffff" opacity="0.95"/>
+            <path d="M40 175 C45 125, 155 125, 160 175 Z" fill="#ffffff" opacity="0.95"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="section container">
+      <h2 class="section-title"><span>01</span> 关于我</h2>
+      <div class="about-grid">
+        <div class="card about-card">
+          <p>
+            你好！我是<strong>你的名字</strong>，一名热爱技术与设计的探索者。
+            我关注 Web 开发、开源社区和用户体验，享受从零到一把一个想法落地成真实作品的过程。
+          </p>
+          <p>
+            工作/学习之外，我喜欢阅读、摄影、徒步，也会在 GitHub 上开源自己的小工具和学习笔记。
+            我相信持续积累和分享的力量，欢迎你通过下方的联系方式与我交流！
+          </p>
+        </div>
+        <div class="card info-card">
+          <h3>📍 快速了解</h3>
+          <ul>
+            <li><span>坐标</span><strong>中国 · 北京</strong></li>
+            <li><span>身份</span><strong>全栈开发者 / 学生</strong></li>
+            <li><span>状态</span><strong>开放交流与合作机会</strong></li>
+            <li><span>兴趣</span><strong>开源 · 前端 · 人工智能</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 技能专长 -->
+    <section id="skills" class="section container">
+      <h2 class="section-title"><span>02</span> 技能专长</h2>
+      <div class="skills-grid">
+        <div class="card skill-card">
+          <div class="skill-icon">🎨</div>
+          <h3>前端开发</h3>
+          <p>构建美观、流畅、响应式的网页与应用界面</p>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>TypeScript</span>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <div class="skill-icon">⚙️</div>
+          <h3>后端与工具</h3>
+          <p>设计稳定的服务端逻辑，善用工具提升效率</p>
+          <div class="tags">
+            <span>Node.js</span><span>Python</span><span>Git</span><span>Linux</span><span>SQL</span>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <div class="skill-icon">🚀</div>
+          <h3>工程与协作</h3>
+          <p>规范代码质量，自动化构建与持续交付</p>
+          <div class="tags">
+            <span>GitHub</span><span>CI/CD</span><span>Docker</span><span>VS Code</span><span>Figma</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 精选项目 -->
+    <section id="projects" class="section container">
+      <h2 class="section-title"><span>03</span> 精选项目</h2>
+      <div class="projects-grid">
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="project-icon">📦</span>
+            <div class="project-links">
+              <a href="https://github.com/qwert123285" target="_blank" rel="noopener" title="源代码">源码 ↗</a>
+            </div>
+          </div>
+          <h3>项目一：智能待办清单</h3>
+          <p>一个轻量级本地待办事项应用，支持标签分类、截止日期提醒和深色模式，数据自动保存在浏览器中。</p>
+          <div class="tags"><span>JavaScript</span><span>LocalStorage</span></div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="project-icon">🌐</span>
+            <div class="project-links">
+              <a href="https://github.com/qwert123285" target="_blank" rel="noopener" title="源代码">源码 ↗</a>
+            </div>
+          </div>
+          <h3>项目二：天气数据看板</h3>
+          <p>接入公开天气 API 的可视化看板，实时展示温度趋势、空气质量与降雨概率，支持多城市切换。</p>
+          <div class="tags"><span>API</span><span>Chart.js</span><span>CSS</span></div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="project-icon">🤖</span>
+            <div class="project-links">
+              <a href="https://github.com/qwert123285" target="_blank" rel="noopener" title="源代码">源码 ↗</a>
+            </div>
+          </div>
+          <h3>项目三：开源小工具集</h3>
+          <p>收集日常高频使用的小脚本：批量重命名、Markdown 格式化、图片压缩等，开箱即用。</p>
+          <div class="tags"><span>Python</span><span>开源工具</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 文章分享（点击卡片可弹出阅读正文，正文在 script.js 中修改） -->
+    <section id="articles" class="section container">
+      <h2 class="section-title"><span>04</span> 文章分享</h2>
+      <div class="articles-list" id="articlesList"></div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="section container">
+      <h2 class="section-title"><span>05</span> 联系我</h2>
+      <div class="card contact-card">
+        <h3>一起聊聊想法、合作或技术？</h3>
+        <p>无论是项目合作、问题交流，还是单纯打个招呼，都欢迎给我发邮件或留言。</p>
+        <div class="contact-actions">
+          <a href="mailto:hello@example.com" class="btn btn-primary">✉️ 发邮件给我</a>
+          <button class="btn btn-outline" id="copyEmailBtn">复制邮箱地址</button>
+          <a href="https://github.com/qwert123285" target="_blank" rel="noopener" class="btn btn-outline">访问我的 GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> 你的名字 · Powered by GitHub Pages · 用心制作</p>
+    </div>
+  </footer>
+
+  <!-- 文章阅读弹窗 -->
+  <div class="modal-overlay" id="articleModal" hidden>
+    <div class="modal card">
+      <div class="modal-header">
+        <h3 id="modalTitle"></h3>
+        <button class="close-btn" id="modalClose" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-meta" id="modalMeta"></div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
